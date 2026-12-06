@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-05T11:49:17Z",
-  "lastCommit": "34ecd0ec9e2498f41c416d24c21f8413ec44388a",
+  "lastSync": "2026-12-06T11:45:43Z",
+  "lastCommit": "6784c51cb73704624f1ffa4961b3157b7441b497",
   "stores": {
     "modelcontextprotocol/modelcontextprotocol": {
       "gemini": {
@@ -12,7 +12,7 @@
       "commit": "e1effa02221f6406a7ae04940df16801c9e16351",
       "branch": "main",
       "docsPath": "docs/docs",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "MoonshotAI/kimi-cli": {
@@ -25,7 +25,7 @@
       "commit": "9ab1286b8fe4e6bcd116949a27ce5e0ac3389c82",
       "branch": "main",
       "docsPath": "packages/kosong/src/kosong",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "lastmile-ai/mcp-agent": {
@@ -38,7 +38,7 @@
       "commit": "f62d849350816588b1c6294e7914bbe4d8b84072",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "modelcontextprotocol/python-sdk": {
@@ -51,7 +51,7 @@
       "commit": "77001c96f9507be0f4d009b83210a384a5e08bda",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "stanfordnlp/dspy": {
@@ -64,7 +64,7 @@
       "commit": "e014d6766b38919b7c1c8717d8d6e7dd0b2c0840",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "anthropics/claude-agent-sdk-python": {
@@ -77,8 +77,8 @@
       "commit": "6a1d71ee3c28fb5d01bd4a8fe5e6fdcf41ba4981",
       "branch": "main",
       "docsPath": "examples",
-      "synced": "2026-12-05T11:39:06Z",
-      "status": "success"
+      "synced": "2026-12-06T11:35:05Z",
+      "status": "unchanged"
     },
     "python-trio/trio": {
       "gemini": {
@@ -90,7 +90,7 @@
       "commit": "b6aea0f6e5bd4994b1ffb4eb0dc851189f9bdfbd",
       "branch": "main",
       "docsPath": "docs/source",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "browser-use/workflow-use": {
@@ -103,21 +103,21 @@
       "commit": "8b72e5e328a9b752212261434dcb065db7ca80ec",
       "branch": "main",
       "docsPath": "workflows",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "browser-use/browser-use": {
       "gemini": {
         "files": 50,
-        "cost": 0.03023745,
-        "synced": "2026-12-03T02:01:05Z",
+        "cost": 0.0303072,
+        "synced": "2026-12-06T11:45:26Z",
         "status": "success"
       },
-      "commit": "f109c3840bbbc707277928d5ffc0b3d3626f261b",
+      "commit": "30dffbb9285e7bd8d2c81698d8a4712d5953ada5",
       "branch": "main",
       "docsPath": "browser_use",
-      "synced": "2026-12-05T11:39:06Z",
-      "status": "unchanged"
+      "synced": "2026-12-06T11:35:05Z",
+      "status": "success"
     },
     "Factory-AI/factory": {
       "gemini": {
@@ -129,21 +129,21 @@
       "commit": "ddd7d36e2577929ad1a2c1dc5b9ee04580325c3b",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     },
     "raycast/extensions": {
       "gemini": {
         "files": 109,
         "cost": 0.028255950000000002,
-        "synced": "2026-12-04T04:11:10Z",
+        "synced": "2026-12-06T11:45:43Z",
         "status": "success"
       },
-      "commit": "ae29937108f5695d593bef7834bc090ad0db76f3",
+      "commit": "15b27c609c3b8d13edfb1752466fe3dd2ca2b5c6",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-05T11:39:06Z",
-      "status": "unchanged"
+      "synced": "2026-12-06T11:35:05Z",
+      "status": "success"
     },
     "typst/typst": {
       "gemini": {
@@ -168,7 +168,7 @@
       "commit": "011b1d1eea07ef16cfd0c2c8e1e8ef45ef03f098",
       "branch": "master",
       "docsPath": "src",
-      "synced": "2026-12-05T11:39:06Z",
+      "synced": "2026-12-06T11:35:05Z",
       "status": "unchanged"
     }
   },
