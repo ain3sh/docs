@@ -9,16 +9,16 @@ A curated collection of documentation mirrors with automated semantic search ind
 | --- | --- | --- | --- | --- | --- |
 | Factory-AI/factory | [https://github.com/Factory-AI/factory](https://github.com/Factory-AI/factory) | main | docs | 712696a | 2026-12-17T09:26:41Z |
 | vadimdemedes/ink | [https://github.com/vadimdemedes/ink](https://github.com/vadimdemedes/ink) | master | src | 011b1d1 | 2026-11-24T13:25:56Z |
-| stanfordnlp/dspy | [https://github.com/stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | main | docs | 58e19f9 | 2026-12-22T09:56:26Z |
+| stanfordnlp/dspy | [https://github.com/stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | main | docs | 2c90703 | 2026-12-23T09:42:16Z |
 | lastmile-ai/mcp-agent | [https://github.com/lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) | main | docs | f62d849 | 2026-01-26T04:18:33Z |
 | MoonshotAI/kimi-cli | [https://github.com/MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli) | main | packages/kosong/src/kosong | 9ab1286 | 2026-09-23T08:24:12Z |
 | modelcontextprotocol/modelcontextprotocol | [https://github.com/modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | main | docs/docs | fb2bcf7 | 2026-12-22T09:56:26Z |
-| modelcontextprotocol/python-sdk | [https://github.com/modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | main | docs | 8472c8a | 2026-12-21T10:15:36Z |
-| anthropics/claude-agent-sdk-python | [https://github.com/anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | main | examples | bbfbf16 | 2026-12-22T09:56:25Z |
+| modelcontextprotocol/python-sdk | [https://github.com/modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | main | docs | 528341b | 2026-12-23T09:42:15Z |
+| anthropics/claude-agent-sdk-python | [https://github.com/anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | main | examples | 469aea8 | 2026-12-23T09:42:14Z |
 | browser-use/browser-use | [https://github.com/browser-use/browser-use](https://github.com/browser-use/browser-use) | main | browser_use | 68dd14f | 2026-12-17T09:26:35Z |
 | browser-use/workflow-use | [https://github.com/browser-use/workflow-use](https://github.com/browser-use/workflow-use) | main | workflows | 8b72e5e | 2026-11-30T13:11:08Z |
 | python-trio/trio | [https://github.com/python-trio/trio](https://github.com/python-trio/trio) | main | docs/source | 057924c | 2026-12-08T14:03:14Z |
-| raycast/extensions | [https://github.com/raycast/extensions](https://github.com/raycast/extensions) | main | docs | e25e9c7 | 2026-12-22T09:56:28Z |
+| raycast/extensions | [https://github.com/raycast/extensions](https://github.com/raycast/extensions) | main | docs | e1db226 | 2026-12-23T09:42:17Z |
 | typst/typst | [https://github.com/typst/typst](https://github.com/typst/typst) | main | docs/reference | e71382c | 2026-05-05T05:46:45Z |
 <!-- /AUTO:MIRROR_STATUS -->
 
@@ -28,9 +28,9 @@ A curated collection of documentation mirrors with automated semantic search ind
 This repository includes automated indexing for Gemini File Search API.
 
 - **Stores**: 13
-- **Files indexed**: 1141
+- **Files indexed**: 1140
 - **Total cost**: $0.4574
-- **Last sync**: 2026-12-22T10:07:02Z
+- **Last sync**: 2026-12-23T09:52:45Z
 
 Use the [search-context MCP server](https://github.com/ain3sh/search-context) to query these docs semantically.
 <!-- /AUTO:SEMANTIC_SEARCH -->
@@ -166,21 +166,19 @@ Use the [search-context MCP server](https://github.com/ain3sh/search-context) to
 │   │   ├── 2026-07-28
 │   │   └── draft
 │   └── python-sdk
-│       ├── .overrides
 │       ├── advanced
 │       ├── client
 │       ├── get-started
 │       ├── handlers
-│       ├── js
 │       ├── run
 │       ├── servers
 │       ├── deprecated.md
-│       ├── extra.css
 │       ├── fastmcp.md
 │       ├── favicon.svg
 │       ├── index.md
 │       ├── migration.md
 │       ├── protocol-versions.md
+│       ├── site.yml
 │       ├── translations.md
 │       ├── troubleshooting.md
 │       └── whats-new.md
