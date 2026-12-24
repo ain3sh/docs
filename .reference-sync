@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-23T09:52:45Z",
-  "lastCommit": "10b41615bea431ce8e7b88f4268f901e1bca1602",
+  "lastSync": "2026-12-24T10:08:32Z",
+  "lastCommit": "dd230a0f0fa817343c75f77a5af427ea8ca5fda0",
   "stores": {
     "modelcontextprotocol/modelcontextprotocol": {
       "gemini": {
@@ -12,7 +12,7 @@
       "commit": "fb2bcf7ed6be7c262d60b4323690b08d08b8c1ad",
       "branch": "main",
       "docsPath": "docs/docs",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     },
     "MoonshotAI/kimi-cli": {
@@ -25,7 +25,7 @@
       "commit": "9ab1286b8fe4e6bcd116949a27ce5e0ac3389c82",
       "branch": "main",
       "docsPath": "packages/kosong/src/kosong",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     },
     "lastmile-ai/mcp-agent": {
@@ -38,7 +38,7 @@
       "commit": "f62d849350816588b1c6294e7914bbe4d8b84072",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     },
     "modelcontextprotocol/python-sdk": {
@@ -51,33 +51,33 @@
       "commit": "528341bdd3b0a60b68823050865b18243e6c49ac",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-23T09:42:17Z",
-      "status": "success"
+      "synced": "2026-12-24T09:58:06Z",
+      "status": "unchanged"
     },
     "stanfordnlp/dspy": {
       "gemini": {
         "files": 184,
-        "cost": 0.036761999999999996,
-        "synced": "2026-12-23T09:52:42Z",
+        "cost": 0.036770699999999996,
+        "synced": "2026-12-24T10:08:32Z",
         "status": "success"
       },
-      "commit": "2c90703aae625a5513fa5b9ca78b4c6fe75c7d58",
+      "commit": "31b00ee54dd5037782593679c0dbd26ac8fe1d79",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "success"
     },
     "anthropics/claude-agent-sdk-python": {
       "gemini": {
         "files": 22,
         "cost": 0.004848299999999999,
-        "synced": "2026-12-23T09:52:25Z",
+        "synced": "2026-12-24T10:08:14Z",
         "status": "success"
       },
-      "commit": "469aea858c5450670319a1b99127eed2899dd047",
+      "commit": "6194733ee06e0a032d1c34afaafe0363d23aeb1e",
       "branch": "main",
       "docsPath": "examples",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "success"
     },
     "python-trio/trio": {
@@ -90,7 +90,7 @@
       "commit": "057924cee1e93bab18d2a1fb0ccb635d77611633",
       "branch": "main",
       "docsPath": "docs/source",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     },
     "browser-use/workflow-use": {
@@ -103,7 +103,7 @@
       "commit": "8b72e5e328a9b752212261434dcb065db7ca80ec",
       "branch": "main",
       "docsPath": "workflows",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     },
     "browser-use/browser-use": {
@@ -116,7 +116,7 @@
       "commit": "68dd14f0b5203a086dac0f50acee6b3322e4bd7f",
       "branch": "main",
       "docsPath": "browser_use",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     },
     "Factory-AI/factory": {
@@ -129,20 +129,20 @@
       "commit": "712696a1010f2b9e6ceb4f764d03eff4584624b2",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     },
     "raycast/extensions": {
       "gemini": {
         "files": 113,
         "cost": 0.031501049999999996,
-        "synced": "2026-12-23T09:52:45Z",
+        "synced": "2026-12-24T10:08:30Z",
         "status": "success"
       },
-      "commit": "e1db22670429e275c3fa7e0d25cd92f0d2be7d36",
+      "commit": "507b96e39e8dbc75398069a7d32735c2804e1e53",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "success"
     },
     "typst/typst": {
@@ -168,7 +168,7 @@
       "commit": "011b1d1eea07ef16cfd0c2c8e1e8ef45ef03f098",
       "branch": "master",
       "docsPath": "src",
-      "synced": "2026-12-23T09:42:17Z",
+      "synced": "2026-12-24T09:58:06Z",
       "status": "unchanged"
     }
   },
