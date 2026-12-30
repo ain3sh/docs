@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-29T10:47:57Z",
-  "lastCommit": "530847736372c0b05193fb14edce95b5ebc34003",
+  "lastSync": "2026-12-30T10:37:09Z",
+  "lastCommit": "3db5b9fafbe530db5c9abf56668fad7a2312ce15",
   "stores": {
     "modelcontextprotocol/modelcontextprotocol": {
       "gemini": {
@@ -12,8 +12,8 @@
       "commit": "b01915d4bbce59b39f65a36a89282f40e72921a4",
       "branch": "main",
       "docsPath": "docs/docs",
-      "synced": "2026-12-29T10:37:27Z",
-      "status": "success"
+      "synced": "2026-12-30T10:26:35Z",
+      "status": "unchanged"
     },
     "MoonshotAI/kimi-cli": {
       "gemini": {
@@ -25,7 +25,7 @@
       "commit": "9ab1286b8fe4e6bcd116949a27ce5e0ac3389c82",
       "branch": "main",
       "docsPath": "packages/kosong/src/kosong",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "lastmile-ai/mcp-agent": {
@@ -38,7 +38,7 @@
       "commit": "f62d849350816588b1c6294e7914bbe4d8b84072",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "modelcontextprotocol/python-sdk": {
@@ -51,7 +51,7 @@
       "commit": "528341bdd3b0a60b68823050865b18243e6c49ac",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "stanfordnlp/dspy": {
@@ -64,7 +64,7 @@
       "commit": "c4e2fbddae79fc6aa7a13b61095af98494dbb090",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "anthropics/claude-agent-sdk-python": {
@@ -77,7 +77,7 @@
       "commit": "6194733ee06e0a032d1c34afaafe0363d23aeb1e",
       "branch": "main",
       "docsPath": "examples",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "python-trio/trio": {
@@ -90,7 +90,7 @@
       "commit": "793f2671244b31ceec3c9159dba9545c275e493c",
       "branch": "main",
       "docsPath": "docs/source",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "browser-use/workflow-use": {
@@ -103,7 +103,7 @@
       "commit": "8b72e5e328a9b752212261434dcb065db7ca80ec",
       "branch": "main",
       "docsPath": "workflows",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "browser-use/browser-use": {
@@ -116,7 +116,7 @@
       "commit": "fb2d8d0d31b2ad1203c291c9f304a53e833d360f",
       "branch": "main",
       "docsPath": "browser_use",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "Factory-AI/factory": {
@@ -129,20 +129,20 @@
       "commit": "712696a1010f2b9e6ceb4f764d03eff4584624b2",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "unchanged"
     },
     "raycast/extensions": {
       "gemini": {
         "files": 113,
         "cost": 0.031501049999999996,
-        "synced": "2026-12-29T10:47:52Z",
+        "synced": "2026-12-30T10:37:09Z",
         "status": "success"
       },
-      "commit": "3bf1838573f1d6cc20ce5fcfdb354df0a97dc1c2",
+      "commit": "8f7ec57a2d499b462710acc00f82e5ef7e5803dd",
       "branch": "main",
       "docsPath": "docs",
-      "synced": "2026-12-29T10:37:27Z",
+      "synced": "2026-12-30T10:26:35Z",
       "status": "success"
     },
     "typst/typst": {
@@ -168,8 +168,8 @@
       "commit": "bf22b00c778758bd3dc3d9487f1030cda2c18a35",
       "branch": "master",
       "docsPath": "src",
-      "synced": "2026-12-29T10:37:27Z",
-      "status": "success"
+      "synced": "2026-12-30T10:26:35Z",
+      "status": "unchanged"
     }
   },
   "geminiExclusionsHash": "4b2f4a34af1ed7dfc5d3ed505747999518b9a9d1e106a78a626634934e393db2"
